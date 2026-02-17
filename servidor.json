@@ -1,8 +1,8 @@
 {
     "users": [
         { "documento": 1097497124, "nombre": "Karol Torres", "correo": "karoln.oficiall@gmail.com"},
-        { "documento": 1005331719, "nombre": "Sebastian Patiño", "correo": "juanseba@gmail.com"},
-        { "documento": 1001234567, "nombre": "Santiago Calvete", "correo": "Santiago.calvete.gmail.com"},
+        { "documento": 1005331719, "nombre": "Sebastian Patiño", "correo": "sebas:patino@gmail.com"},
+        { "documento": 1001234567, "nombre": "Santiago Calvete", "correo": "Santiago.calvetegmail.com"},
         { "documento": 1097497125, "nombre": "Wilmer Ardila", "correo": "wilmer.ardila@gmail.com" },
         { "documento": 1090494126, "nombre": "Isabella Garcia", "correo": "isabella.garcia@gmail.com" },
         { "documento": 1094487125, "nombre": "Fernado Rodriguez", "correo": "Fernando.garcia@gmail.com" },
