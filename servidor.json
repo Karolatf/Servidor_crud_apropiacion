@@ -1,0 +1,17 @@
+{
+    "users": [
+        { "documento": 1097497124, "nombre": "Karol Torres", "correo": "karoln.oficiall@gmail.com"},
+        { "documento": 1005331719, "nombre": "Sebastian Patiño", "correo": "juanseba@gmail.com"},
+        { "documento": 1001234567, "nombre": "Santiago Calvete", "correo": "Santiago.calvete.gmail.com"},
+        { "documento": 1097497125, "nombre": "Wilmer Ardila", "correo": "wilmer.ardila@gmail.com" },
+        { "documento": 1090494126, "nombre": "Isabella Garcia", "correo": "isabella.garcia@gmail.com" },
+        { "documento": 1094487125, "nombre": "Fernado Rodriguez", "correo": "Fernando.garcia@gmail.com" },
+        { "documento": 1097248032, "nombre": "Manuel Serrano", "correo": "manuel.serrano@gmail.com" },
+        { "documento": 1039809238, "nombre": "Dario Herrera", "correo": "dario.herrera@gmail.com" },
+        { "documento": 1232488392, "nombre": "John Bueno", "correo": "john.bueno@gmail.com" },
+        { "documento": 1482309202, "nombre": "Paulo Pacheco", "correo": "paulo.pacheco@gmail.com" }
+    ],
+
+    "tasks": []
+}
+
